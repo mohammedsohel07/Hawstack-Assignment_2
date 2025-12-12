@@ -1,0 +1,11 @@
+com\example\ratingapi\RatingApiApplication.class
+com\example\ratingapi\model\Course.class
+com\example\ratingapi\controller\RatingController.class
+com\example\ratingapi\repository\CourseRepository.class
+com\example\ratingapi\service\RatingService.class
+com\example\ratingapi\model\User.class
+com\example\ratingapi\repository\EnrollmentRepository.class
+com\example\ratingapi\repository\UserRepository.class
+com\example\ratingapi\model\Enrollment.class
+com\example\ratingapi\model\CourseRating.class
+com\example\ratingapi\repository\CourseRatingRepository.class
